@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://tayssire.github.io/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tayssire.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tayssire.github.io/en/"/>
+  </url>
+  <url>
+    <loc>https://tayssire.github.io/projets/bim-4d.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tayssire.github.io/projets/bim-4d.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tayssire.github.io/en/projects/bim-4d.html"/>
+  </url>
+  <url>
+    <loc>https://tayssire.github.io/projets/clermont-ferrand.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tayssire.github.io/projets/clermont-ferrand.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tayssire.github.io/en/projects/clermont-ferrand.html"/>
+  </url>
+  <url>
+    <loc>https://tayssire.github.io/projets/cartographie-projets.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tayssire.github.io/projets/cartographie-projets.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tayssire.github.io/en/projects/project-mapping.html"/>
+  </url>
+  <url>
+    <loc>https://tayssire.github.io/projets/base-geotechnique.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tayssire.github.io/projets/base-geotechnique.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tayssire.github.io/en/projects/geotechnical-database.html"/>
+  </url>
+  <url>
+    <loc>https://tayssire.github.io/en/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tayssire.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tayssire.github.io/en/"/>
+  </url>
+  <url>
+    <loc>https://tayssire.github.io/en/projects/bim-4d.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tayssire.github.io/projets/bim-4d.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tayssire.github.io/en/projects/bim-4d.html"/>
+  </url>
+  <url>
+    <loc>https://tayssire.github.io/en/projects/clermont-ferrand.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tayssire.github.io/projets/clermont-ferrand.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tayssire.github.io/en/projects/clermont-ferrand.html"/>
+  </url>
+  <url>
+    <loc>https://tayssire.github.io/en/projects/project-mapping.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tayssire.github.io/projets/cartographie-projets.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tayssire.github.io/en/projects/project-mapping.html"/>
+  </url>
+  <url>
+    <loc>https://tayssire.github.io/en/projects/geotechnical-database.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tayssire.github.io/projets/base-geotechnique.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tayssire.github.io/en/projects/geotechnical-database.html"/>
+  </url>
+</urlset>
